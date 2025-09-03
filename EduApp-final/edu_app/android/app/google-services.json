@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1090171524232",
+    "project_id": "eduwave2-de822",
+    "storage_bucket": "eduwave2-de822.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090171524232:android:99a43de296f4280f63fb3d",
+        "android_client_info": {
+          "package_name": "com.example.edu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPHJOUYAR6mw6ir7SmicD2JKRhF_exsjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
